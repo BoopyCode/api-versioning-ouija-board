@@ -1,0 +1,2 @@
+# No external dependencies - just Python's standard library
+# (and maybe a sacrificial offering to the API gods)
